@@ -1,0 +1,59 @@
+/* إعدادات الخطوط والألوان الأساسية */
+:root {
+  font-family: 'Segoe UI', sans-serif;
+  line-height: 1.5;
+  font-weight: 400;
+  color: #ffffff;
+  background-color: #313866; /* خلفية الصفحة */
+  font-synthesis: none;
+  text-rendering: optimizeLegibility;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+/* حذف المسافات الافتراضية من كل العناصر */
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+/* ضبط جسم الصفحة للتوسيط الكامل */
+body {
+  min-height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background-color: #313866;
+}
+
+/* روابط */
+a {
+  color: #FF7BBF;
+  text-decoration: none;
+}
+a:hover {
+  text-decoration: underline;
+}
+
+/* أزرار عامة */
+button {
+  border-radius: 8px;
+  border: none;
+  padding: 10px 16px;
+  font-size: 16px;
+  font-weight: 500;
+  font-family: inherit;
+  cursor: pointer;
+  transition: 0.3s ease;
+}
+button:focus {
+  outline: none;
+}
+
+/* رؤوس */
+h1 {
+  font-size: 2em;
+  font-weight: bold;
+  margin-bottom: 20px;
+}
